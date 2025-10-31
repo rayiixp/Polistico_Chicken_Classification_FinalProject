@@ -1,0 +1,10 @@
+0 Leghorn
+1 Rhode Island...
+2 Plymouth Roc...
+3 Orpington
+4 Sussex
+5 Australorp
+6 Silkie
+7 Dong Tao
+8 Wyandotte
+9 Shamo
